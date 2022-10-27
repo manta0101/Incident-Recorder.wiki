@@ -13,3 +13,6 @@ Some participants from OSDFCon have asked for a different platform release. I am
 
 **update 11-4-2021**  
 Sign up and come to my talk on OSDFCon( [https://www.osdfcon.org/](https://www.osdfcon.org/) ) December 1, 2021 to see the latest release.  
+### update 10-26-2022
+Hello, I am back from a long Hiatus. I am going to release a new version of the incident recorder tonight. This one has a chat server and a Chat client. The minor release I have planned after this is to integrate a configuration so the incident recorder can send it along with the chat client to the incident responders. Right now that only exists through a manual process of editing the config file. 
+ 
